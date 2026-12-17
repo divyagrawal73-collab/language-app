@@ -1,0 +1,698 @@
+{
+  "id": "curriculum-a1-template",
+  "version": 1,
+  "levels": [
+    {
+      "id": "level-a1",
+      "slug": "a1",
+      "order": 1,
+      "code": "A1",
+      "modules": [
+        {
+          "id": "module-grammar",
+          "slug": "grammar",
+          "order": 1,
+          "title": "Grammar",
+          "type": "core",
+          "units": [
+            {
+              "id": "unit-grammar-1",
+              "slug": "sentence-foundations",
+              "order": 1,
+              "title": "Sentence Foundations",
+              "lessons": [
+                {
+                  "id": "lesson-grammar-1-1",
+                  "slug": "subject-pronouns",
+                  "order": 1,
+                  "title": "Subject Pronouns",
+                  "type": "grammar",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "Identify common subject pronouns",
+                    "Use subject pronouns in simple sentences"
+                  ],
+                  "concepts": [
+                    "subject pronouns",
+                    "sentence subject"
+                  ],
+                  "depends_on": []
+                },
+                {
+                  "id": "lesson-grammar-1-2",
+                  "slug": "to-be-in-present",
+                  "order": 2,
+                  "title": "To Be in Present",
+                  "type": "grammar",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "Conjugate to be in present tense",
+                    "Form basic affirmative statements"
+                  ],
+                  "concepts": [
+                    "present tense",
+                    "to be",
+                    "affirmative sentences"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-1-1"
+                  ]
+                },
+                {
+                  "id": "lesson-grammar-1-3",
+                  "slug": "simple-negatives",
+                  "order": 3,
+                  "title": "Simple Negatives",
+                  "type": "grammar",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Form negative sentences with to be",
+                    "Recognize negative sentence patterns"
+                  ],
+                  "concepts": [
+                    "negation",
+                    "to be negative",
+                    "sentence structure"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-1-2"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-grammar-2",
+              "slug": "basic-questions",
+              "order": 2,
+              "title": "Basic Questions",
+              "lessons": [
+                {
+                  "id": "lesson-grammar-2-1",
+                  "slug": "yes-no-questions",
+                  "order": 1,
+                  "title": "Yes/No Questions",
+                  "type": "grammar",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Form yes/no questions with to be",
+                    "Use rising question structure"
+                  ],
+                  "concepts": [
+                    "yes/no questions",
+                    "inversion",
+                    "question forms"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-1-2"
+                  ]
+                },
+                {
+                  "id": "lesson-grammar-2-2",
+                  "slug": "wh-questions",
+                  "order": 2,
+                  "title": "Wh- Questions",
+                  "type": "grammar",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Use common wh- words",
+                    "Ask for basic personal information"
+                  ],
+                  "concepts": [
+                    "wh- words",
+                    "information questions",
+                    "word order"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-2-1"
+                  ]
+                },
+                {
+                  "id": "lesson-grammar-2-3",
+                  "slug": "short-answers",
+                  "order": 3,
+                  "title": "Short Answers",
+                  "type": "grammar",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Respond to yes/no questions briefly",
+                    "Match short answers to subject pronouns"
+                  ],
+                  "concepts": [
+                    "short answers",
+                    "auxiliary usage",
+                    "pronoun agreement"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-2-1",
+                    "lesson-grammar-1-1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-grammar-3",
+              "slug": "everyday-time-and-actions",
+              "order": 3,
+              "title": "Everyday Time and Actions",
+              "lessons": [
+                {
+                  "id": "lesson-grammar-3-0",
+                  "slug": "basic-verb-conjugation",
+                  "order": 1,
+                  "title": "Basic Verb Conjugation",
+                  "type": "grammar",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Understand how regular verbs change with subjects",
+                    "Form simple sentences using common verbs"
+                  ],
+                  "concepts": [
+                    "verb conjugation",
+                    "subject-verb agreement",
+                    "base verbs"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-1-1"
+                  ]
+                },
+                {
+                  "id": "lesson-grammar-3-1",
+                  "slug": "simple-present-for-routines",
+                  "order": 2,
+                  "title": "Simple Present for Routines",
+                  "type": "grammar",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Describe daily routines in simple present",
+                    "Use base verb forms with common subjects"
+                  ],
+                  "concepts": [
+                    "simple present",
+                    "daily routines",
+                    "verb base form"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-1-1"
+                  ]
+                },
+                {
+                  "id": "lesson-grammar-3-2",
+                  "slug": "adverbs-of-frequency",
+                  "order": 3,
+                  "title": "Adverbs of Frequency",
+                  "type": "grammar",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Place adverbs of frequency correctly",
+                    "Express how often actions happen"
+                  ],
+                  "concepts": [
+                    "adverbs of frequency",
+                    "word order",
+                    "routine descriptions"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-3-1"
+                  ]
+                },
+                {
+                  "id": "lesson-grammar-3-3",
+                  "slug": "prepositions-of-time",
+                  "order": 4,
+                  "title": "Prepositions of Time",
+                  "type": "grammar",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Use basic time prepositions accurately",
+                    "State days, times, and parts of the day"
+                  ],
+                  "concepts": [
+                    "prepositions of time",
+                    "at/on/in",
+                    "time expressions"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-3-1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-grammar-review",
+              "slug": "a1-review-basics",
+              "order": 4,
+              "title": "Review: Core Basics",
+              "lessons": [
+                {
+                  "id": "lesson-review-1",
+                  "slug": "review-basics",
+                  "order": 1,
+                  "title": "Review of Basics",
+                  "type": "grammar",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Reinforce key A1 grammar concepts",
+                    "Improve recall and accuracy"
+                  ],
+                  "concepts": [
+                    "review",
+                    "reinforcement"
+                  ],
+                  "depends_on": [
+                    "lesson-grammar-2-3",
+                    "lesson-grammar-3-2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "module-vocabulary",
+          "slug": "vocabulary",
+          "order": 2,
+          "title": "Vocabulary",
+          "type": "core",
+          "units": [
+            {
+              "id": "unit-vocab-1",
+              "slug": "personal-basics",
+              "order": 1,
+              "title": "Personal Basics",
+              "lessons": [
+                {
+                  "id": "lesson-vocab-1-1",
+                  "slug": "greetings-and-introductions",
+                  "order": 1,
+                  "title": "Greetings and Introductions",
+                  "type": "vocabulary",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "Recognize common greeting phrases",
+                    "Use basic introduction vocabulary"
+                  ],
+                  "concepts": [
+                    "greetings",
+                    "introductions",
+                    "polite expressions"
+                  ],
+                  "depends_on": []
+                },
+                {
+                  "id": "lesson-vocab-1-2",
+                  "slug": "countries-and-nationalities",
+                  "order": 2,
+                  "title": "Countries and Nationalities",
+                  "type": "vocabulary",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "Name common countries",
+                    "Use nationality adjectives in simple statements"
+                  ],
+                  "concepts": [
+                    "countries",
+                    "nationalities",
+                    "identity vocabulary"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-1-1"
+                  ]
+                },
+                {
+                  "id": "lesson-vocab-1-3",
+                  "slug": "numbers-1-100",
+                  "order": 3,
+                  "title": "Numbers 1-100",
+                  "type": "vocabulary",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "Understand numbers in speech and text",
+                    "Use numbers for age and contact details"
+                  ],
+                  "concepts": [
+                    "numbers",
+                    "counting",
+                    "personal information"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-1-1"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-vocab-2",
+              "slug": "home-and-daily-life",
+              "order": 2,
+              "title": "Home and Daily Life",
+              "lessons": [
+                {
+                  "id": "lesson-vocab-2-1",
+                  "slug": "family-members",
+                  "order": 1,
+                  "title": "Family Members",
+                  "type": "vocabulary",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Identify immediate family terms",
+                    "Describe simple family relationships"
+                  ],
+                  "concepts": [
+                    "family vocabulary",
+                    "relationships",
+                    "possessive context"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-1-1"
+                  ]
+                },
+                {
+                  "id": "lesson-vocab-2-2",
+                  "slug": "rooms-and-furniture",
+                  "order": 2,
+                  "title": "Rooms and Furniture",
+                  "type": "vocabulary",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Name common rooms and furniture items",
+                    "Describe where objects are in the home"
+                  ],
+                  "concepts": [
+                    "home vocabulary",
+                    "rooms",
+                    "furniture"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-2-1"
+                  ]
+                },
+                {
+                  "id": "lesson-vocab-2-3",
+                  "slug": "daily-activities",
+                  "order": 3,
+                  "title": "Daily Activities",
+                  "type": "vocabulary",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Recognize common routine verbs",
+                    "Label everyday actions clearly"
+                  ],
+                  "concepts": [
+                    "routine verbs",
+                    "daily life",
+                    "action vocabulary"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-1-3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-vocab-3",
+              "slug": "food-and-places",
+              "order": 3,
+              "title": "Food and Places",
+              "lessons": [
+                {
+                  "id": "lesson-vocab-3-1",
+                  "slug": "food-and-drinks",
+                  "order": 1,
+                  "title": "Food and Drinks",
+                  "type": "vocabulary",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Name common food and drink items",
+                    "Use quantity words for simple choices"
+                  ],
+                  "concepts": [
+                    "food vocabulary",
+                    "drinks vocabulary",
+                    "basic quantities"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-1-3"
+                  ]
+                },
+                {
+                  "id": "lesson-vocab-3-2",
+                  "slug": "shops-and-services",
+                  "order": 2,
+                  "title": "Shops and Services",
+                  "type": "vocabulary",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Identify common places in town",
+                    "Match places with basic purposes"
+                  ],
+                  "concepts": [
+                    "places in town",
+                    "services",
+                    "location vocabulary"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-3-1"
+                  ]
+                },
+                {
+                  "id": "lesson-vocab-3-3",
+                  "slug": "transportation-words",
+                  "order": 3,
+                  "title": "Transportation Words",
+                  "type": "vocabulary",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Recognize common transport terms",
+                    "Discuss simple travel choices"
+                  ],
+                  "concepts": [
+                    "transport vocabulary",
+                    "travel basics",
+                    "movement terms"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-3-2"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "module-speaking",
+          "slug": "speaking",
+          "order": 3,
+          "title": "Speaking",
+          "type": "practice",
+          "units": [
+            {
+              "id": "unit-speaking-1",
+              "slug": "core-interaction",
+              "order": 1,
+              "title": "Core Interaction",
+              "lessons": [
+                {
+                  "id": "lesson-speaking-1-1",
+                  "slug": "saying-hello-and-goodbye",
+                  "order": 1,
+                  "title": "Saying Hello and Goodbye",
+                  "type": "speaking",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "Use greetings in short interactions",
+                    "Close conversations politely"
+                  ],
+                  "concepts": [
+                    "opening phrases",
+                    "closing phrases",
+                    "politeness"
+                  ],
+                  "depends_on": []
+                },
+                {
+                  "id": "lesson-speaking-1-2",
+                  "slug": "introducing-yourself",
+                  "order": 2,
+                  "title": "Introducing Yourself",
+                  "type": "speaking",
+                  "difficulty": 1,
+                  "learning_objectives": [
+                    "State name and basic personal details",
+                    "Deliver a short self-introduction"
+                  ],
+                  "concepts": [
+                    "self-introduction",
+                    "personal details",
+                    "basic fluency"
+                  ],
+                  "depends_on": [
+                    "lesson-speaking-1-1",
+                    "lesson-vocab-1-1"
+                  ]
+                },
+                {
+                  "id": "lesson-speaking-1-3",
+                  "slug": "asking-simple-personal-questions",
+                  "order": 3,
+                  "title": "Asking Simple Personal Questions",
+                  "type": "speaking",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Ask for name, origin, and age",
+                    "Use clear question intonation"
+                  ],
+                  "concepts": [
+                    "question prompts",
+                    "intonation",
+                    "turn-taking"
+                  ],
+                  "depends_on": [
+                    "lesson-speaking-1-2"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-speaking-2",
+              "slug": "daily-communication",
+              "order": 2,
+              "title": "Daily Communication",
+              "lessons": [
+                {
+                  "id": "lesson-speaking-2-1",
+                  "slug": "talking-about-daily-routine",
+                  "order": 1,
+                  "title": "Talking About Daily Routine",
+                  "type": "speaking",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Describe routine actions in short sequences",
+                    "Use time words in speech"
+                  ],
+                  "concepts": [
+                    "routine speech",
+                    "time markers",
+                    "simple sequencing"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-2-3"
+                  ]
+                },
+                {
+                  "id": "lesson-speaking-2-2",
+                  "slug": "describing-family-and-home",
+                  "order": 2,
+                  "title": "Describing Family and Home",
+                  "type": "speaking",
+                  "difficulty": 2,
+                  "learning_objectives": [
+                    "Talk about family members and home",
+                    "Link basic descriptors in speech"
+                  ],
+                  "concepts": [
+                    "descriptive speaking",
+                    "family talk",
+                    "home talk"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-2-1",
+                    "lesson-vocab-2-2"
+                  ]
+                },
+                {
+                  "id": "lesson-speaking-2-3",
+                  "slug": "making-simple-requests",
+                  "order": 3,
+                  "title": "Making Simple Requests",
+                  "type": "speaking",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Use polite request forms in basic contexts",
+                    "Respond to simple service interactions"
+                  ],
+                  "concepts": [
+                    "requests",
+                    "polite forms",
+                    "service interactions"
+                  ],
+                  "depends_on": [
+                    "lesson-speaking-1-3"
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "unit-speaking-3",
+              "slug": "functional-situations",
+              "order": 3,
+              "title": "Functional Situations",
+              "lessons": [
+                {
+                  "id": "lesson-speaking-3-1",
+                  "slug": "ordering-food",
+                  "order": 1,
+                  "title": "Ordering Food",
+                  "type": "speaking",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Order food and drinks using simple phrases",
+                    "Confirm choices and quantities"
+                  ],
+                  "concepts": [
+                    "ordering phrases",
+                    "food context",
+                    "transaction speech"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-3-1",
+                    "lesson-speaking-2-3"
+                  ]
+                },
+                {
+                  "id": "lesson-speaking-3-2",
+                  "slug": "asking-for-directions",
+                  "order": 2,
+                  "title": "Asking for Directions",
+                  "type": "speaking",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Ask where places are",
+                    "Understand and repeat simple direction language"
+                  ],
+                  "concepts": [
+                    "direction questions",
+                    "location language",
+                    "clarification"
+                  ],
+                  "depends_on": [
+                    "lesson-vocab-3-2"
+                  ]
+                },
+                {
+                  "id": "lesson-speaking-3-3",
+                  "slug": "planning-a-simple-meet-up",
+                  "order": 3,
+                  "title": "Planning a Simple Meet-Up",
+                  "type": "speaking",
+                  "difficulty": 3,
+                  "learning_objectives": [
+                    "Suggest a time and place",
+                    "Agree on basic plans in short dialogue"
+                  ],
+                  "concepts": [
+                    "suggestions",
+                    "time planning",
+                    "agreement phrases"
+                  ],
+                  "depends_on": [
+                    "lesson-speaking-2-1"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

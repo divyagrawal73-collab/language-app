@@ -1,0 +1,62 @@
+{
+  "template_id": "curriculum-a1-template",
+  "default_behavior": "use_template_when_no_override",
+  "languages": {
+    "en": {
+      "code": "en",
+      "language": "English",
+      "curriculum_template_id": "curriculum-a1-template",
+      "lesson_overrides": {},
+      "vocabulary": {}
+    },
+    "es": {
+      "code": "es",
+      "language": "Spanish",
+      "curriculum_template_id": "curriculum-a1-template",
+      "lesson_overrides": {
+        "lesson-grammar-3-0": {
+          "concepts_override": [
+            "verb conjugation",
+            "subject-verb agreement (including verb endings)",
+            "base verbs"
+          ]
+        },
+        "lesson-grammar-3-3": {
+          "concepts_override": [
+            "time expressions with ser/estar usage context",
+            "at/on/in",
+            "time expressions"
+          ]
+        }
+      },
+      "vocabulary": {
+        "lesson-vocab-1-1": {
+          "greetings": {
+            "words": [
+              "hola",
+              "buenos dias",
+              "buenas tardes",
+              "adios"
+            ]
+          }
+        },
+        "lesson-vocab-1-2": {
+          "countries": {
+            "words": [
+              "Estados Unidos",
+              "Espana",
+              "Mexico"
+            ]
+          },
+          "nationalities": {
+            "words": [
+              "estadounidense",
+              "espanol",
+              "mexicano"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

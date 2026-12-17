@@ -1,0 +1,12 @@
+{
+  "name": "language-app",
+  "private": true,
+  "scripts": {
+    "build:curriculum": "tsx curriculum/buildLessons.ts",
+    "generate:content": "tsx content/generator/generateLessons.ts"
+  },
+  "devDependencies": {
+    "tsx": "latest",
+    "typescript": "latest"
+  }
+}
